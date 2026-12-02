@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Sofia Nur Aini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- 1. PRELOADER (LOADING SCREEN) -->
+    <div id="preloader">
+        <div class="loader-content">
+            <span class="loader-text">ソフィア</span>
+            
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <div class="loader-sub">
+                <span class="loader-name">SOFIA NUR AINI</span>
+                <span class="loader-percent" id="loaderPercent">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. HEADER & NAVIGASI -->
+    <header>
+        <div class="logo">SOFIA.</div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#projects">Karya</a></li>
+                <li><a href="#hobby">Hobby</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 3. HERO SECTION -->
+        <section id="home" class="hero-magazine reveal">
+            <div class="border-frame"></div>
+
+            <div class="bio-top-left">
+                <p class="tag">PORTFOLIO</p>
+                <h3>JIKOSOUKAI</h3>
+                <p class="catchphrase">Halo! Siap membuat desain dan web yang kreatif.</p>
+            </div>
+
+            <div class="info-top-right">
+                <p class="birth-date">Klaten, 27-07-2010</p>
+                <p class="project-by">Project By Sofia</p>
+            </div>
+
+            <div class="background-text">
+                <span class="katakana">ソフィア</span>
+                <h1 class="big-name">SOFIA NUR AINI</h1>
+                <span class="sub-name">Developer & Designer</span>
+            </div>
+
+            <!-- KARTU ID INTERAKTIF (FLIP CARD) -->
+            <div class="id-card-wrapper">
+                <div class="lanyard-strap"></div>
+                <div class="lanyard-clip"></div>
+                <div class="card-container">
+                    <div class="id-card" id="idCard">
+                        <div class="hologram-overlay"></div>
+
+                        <!-- SISI DEPAN -->
+                        <div class="card-face card-front">
+                            <span class="card-tag">STUDENT PASS #031</span>
+                            <div class="card-img-box">
+                                <img src="fia.png" alt="Foto ID Card">
+                            </div>
+                            <h3 class="card-name">CREATIVE MEMBER</h3>
+                            <p class="card-sub">WEB DEV & DESIGN</p>
+                            <div class="card-footer-text">KLATEN • 2026</div>
+                        </div>
+                    </div>  
+                </div>  
+            </div>
+
+            <div class="decor-left-bottom">
+                <div class="barcode-lines">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <span class="decor-code">SF-2026 // EDITION</span>
+            </div>
+
+            <div class="info-bottom-right">
+                <p class="quote-title">The Question Is:</p>
+                <p class="quote-text">"It's not impossible, it's just hard."</p>
+            </div>
+        </section>
+
+        <!-- 4. ABOUT ME SECTION -->
+        <section id="about" class="about-section reveal">
+            <div class="section-header">
+                <span class="section-tag">01 // PROFILE</span>
+                <h2 class="section-title">ABOUT ME</h2>
+            </div>
+
+            <div class="about-quote-box">
+                <p class="quote-highlight">
+                    "Berorientasi pada detail visual, rapi dalam mengatur tata letak, dan selalu ingin belajar hal baru."
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <!-- KOLOM 1: IDENTITAS -->
+                <div class="about-card profile-card">
+                    <div class="profile-header-box">
+                        <div class="profile-avatar">
+                            <img src="fotofia.jpeg" alt="Profile Avatar">
+                        </div>
+                        <div>
+                            <h3><span class="icon">✦</span> PERSONAL INFO</h3>
+                            <span class="profile-status-dot">Online / Active</span>
+                        </div>
+                    </div>
+
+                    <ul class="info-list">
+                        <li>
+                            <span class="label">Full Name</span>
+                            <span class="value">Sofia Nur Aini</span>
+                        </li>
+                        <li>
+                            <span class="label">Age & Birth</span>
+                            <span class="value">16 Y.O (Born in Klaten, 2010)</span>
+                        </li>
+                        <li>
+                            <span class="label">Status</span>
+                            <span class="value">SMK Student | Class of 2026</span>
+                        </li>
+                        <li>
+                            <span class="label">Class</span>
+                            <span class="value">XI PPLG 1</span>
+                        </li>
+                        <li>
+                            <span class="label">Location</span>
+                            <span class="value">Klaten, Central Java, ID</span>
+                        </li>
+                        <li>
+                            <span class="label">Core Focus</span>
+                            <span class="value">Front-End & Visual Design</span>
+                        </li>
+                        <li>
+                            <span class="label">Level</span>
+                            <span class="value">Junior Dev & Tech Enthusiast</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- KOLOM 2: SKILLS & STATS -->
+                <div class="about-card skills-stats-card">
+                    <h3><span class="icon">✦</span> SKILLS & TOOLS</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5</span>
+                                <span class="skill-desc">Web Structure</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">CSS3</span>
+                                <span class="skill-desc">Styling & Layout</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-desc">Basic Interactivity</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 60%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Canva</span>
+                                <span class="skill-desc">Graphic & Layout Design</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                        </div>
+                    </div>
+
+                    <div class="mini-stats-grid">
+                        <div class="stat-box">
+                            <h4>07+</h4>
+                            <p>Projects Done</p>
+                        </div>
+                        <div class="stat-box">
+                            <h4>100+</h4>
+                            <p>Learning Hours</p>
+                        </div>
+                        <div class="stat-box">
+                            <h4>01</h4>
+                            <p>Year Exploring</p>
+                        </div>
+                        <div class="stat-box">
+                            <h4>100%</h4>
+                            <p>Dedication</p>
+                        </div>
+                        
+                        <div class="stat-box mission-box">
+                            <span class="mission-tag">🚀 MISSION</span>
+                            <p>Exploring the Digital World & Discovering Potential</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KOLOM 3: PERSONALITY -->
+                <div class="about-card traits-card">
+                    <h3><span class="icon">✦</span> PERSONALITY & FACTS</h3>
+                    <div class="traits-grid">
+                        <div class="trait-item">
+                            <h5>Aesthetic Mindset</h5>
+                            <p>Loves clean, neat, and harmonious visual layouts.</p>
+                        </div>
+                        <div class="trait-item">
+                            <h5>Detail-Oriented</h5>
+                            <p>Pays close attention to spacing, margins, and colors.</p>
+                        </div>
+                        <div class="trait-item">
+                            <h5>Persistent Learner</h5>
+                            <p>Takes time to understand, stays dedicated until it works.</p>
+                        </div>
+                        <div class="trait-item">
+                            <h5>Music Fueled</h5>
+                            <p>More focused and productive with a good playlist.</p>
+                        </div>
+                        <div class="trait-item">
+                            <h5>Curious Explorer</h5>
+                            <p>Enjoys discovering new design concepts and tricks.</p>
+                        </div>
+                        <div class="trait-item">
+                            <h5>Problem Solver</h5>
+                            <p>Doesn't give up easily when facing code errors.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EDUCATION TIMELINE -->
+            <div class="education-box">
+                <h3 class="edu-title"><span class="icon">✦</span> EDUCATION HISTORY</h3>
+                <div class="timeline-container">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span class="edu-year">2016 – 2022</span>
+                        <h4 class="edu-school">Elementary School (SD)</h4>
+                        <p class="edu-desc">Primary Education</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span class="edu-year">2022 – 2025</span>
+                        <h4 class="edu-school">Junior High School (SMP)</h4>
+                        <p class="edu-desc">Secondary Education</p>
+                    </div>
+
+                    <div class="timeline-item active-edu">
+                        <div class="timeline-dot"></div>
+                        <span class="edu-year">2025 – 2028 (Present)</span>
+                        <h4 class="edu-school">Vocational High School (SMK)</h4>
+                        <p class="edu-desc">Major in Software / Tech Exploration</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GOOGLE MAPS -->
+            <div class="location-map-box">
+                <div class="map-header">
+                    <span class="map-tag">📍 LOCATION SCHOOL</span>
+                    <h3 class="map-title">Vocational High School (SMK) Location</h3>
+                </div>
+                <div class="map-iframe-wrapper">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!4v1790831281474!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0UyTW5HMVFF!2m2!1d-7.693853025380063!2d110.7033139563459!3f277.4980002884991!4f0.23237268608245643!5f0.7820865974627469" 
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. KARYA / PROJECTS SECTION -->
+        <section id="projects" class="projects-section reveal">
+            <div class="section-header">
+                <span class="section-tag">02 // PORTFOLIO</span>
+                <h2 class="section-title">FEATURED WORKS</h2>
+            </div>
+
+            <p class="projects-sub">
+                Kumpulan proyek desain presentasi, branding store, karya wallpaper, game interaktif, dan eksplorasi web.
+            </p>
+
+            <div class="projects-grid">
+                <!-- CARD 1 -->
+                <div class="project-card">
+                    <div class="carousel-container" data-carousel>
+                        <div class="carousel-slides">
+                            <img src="ppt1-1.png" alt="PPT 1 Slide 1" class="active-slide">
+                            <img src="ppt1-2.png" alt="PPT 1 Slide 2">
+                            <img src="ppt1-3.png" alt="PPT 1 Slide 3">
+                            <img src="ppt1-4.png" alt="PPT 1 Slide 4">
+                            <img src="ppt1-5.png" alt="PPT 1 Slide 5">
+                            <img src="ppt1-6.png" alt="PPT 1 Slide 6">
+                            <img src="ppt1-7.png" alt="PPT 1 Slide 7">
+                            <img src="ppt1-8.png" alt="PPT 1 Slide 8">
+                            <img src="ppt1-9.png" alt="PPT 1 Slide 9">
+                        </div>
+                        <button class="carousel-btn prev-btn" onclick="moveSlide(this, -1)">❮</button>
+                        <button class="carousel-btn next-btn" onclick="moveSlide(this, 1)">❯</button>
+                        <div class="carousel-indicator">Slide <span class="current-index">1</span> / <span class="total-index">9</span></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">CANVA • PRESENTATION</span>
+                        <h3 class="project-title">Interactive School Presentation</h3>
+                        <p class="project-desc">
+                            Desain presentasi kelompok (6 anggota). Dirancang dan disusun secara mandiri untuk tata letak visual & materi.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="project-card">
+                    <div class="carousel-container" data-carousel>
+                        <div class="carousel-slides">
+                            <img src="ppt2-1.png" alt="PPT 2 Slide 1" class="active-slide">
+                            <img src="ppt2-2.png" alt="PPT 2 Slide 2">
+                            <img src="ppt2-3.png" alt="PPT 2 Slide 3">
+                            <img src="ppt2-4.png" alt="PPT 2 Slide 4">
+                            <img src="ppt2-5.png" alt="PPT 2 Slide 5">
+                            <img src="ppt2-6.png" alt="PPT 2 Slide 6">
+                            <img src="ppt2-7.png" alt="PPT 2 Slide 7">
+                            <img src="ppt2-8.png" alt="PPT 2 Slide 8">
+                            <img src="ppt2-9.png" alt="PPT 2 Slide 9">
+                            <img src="ppt2-10.png" alt="PPT 2 Slide 10">
+                            <img src="ppt2-11.png" alt="PPT 2 Slide 11">
+                            <img src="ppt2-12.png" alt="PPT 2 Slide 12">
+                            <img src="ppt2-13.png" alt="PPT 2 Slide 13">
+                        </div>
+                        <button class="carousel-btn prev-btn" onclick="moveSlide(this, -1)">❮</button>
+                        <button class="carousel-btn next-btn" onclick="moveSlide(this, 1)">❯</button>
+                        <div class="carousel-indicator">Slide <span class="current-index">1</span> / <span class="total-index">13</span></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">CANVA • GROUP PROJECT</span>
+                        <h3 class="project-title">Academic Topic Deck</h3>
+                        <p class="project-desc">
+                            Proyek presentasi kolaboratif 3 anggota dengan tata letak minimalis dan pemilihan warna yang serasi.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="project-card">
+                    <div class="carousel-container" data-carousel>
+                        <div class="carousel-slides">
+                            <img src="topup1.png" alt="TopUp Page 1" class="active-slide">
+                            <img src="topup2.png" alt="TopUp Page 2">
+                            <img src="topup3.png" alt="TopUp Page 3">
+                        </div>
+                        <button class="carousel-btn prev-btn" onclick="moveSlide(this, -1)">❮</button>
+                        <button class="carousel-btn next-btn" onclick="moveSlide(this, 1)">❯</button>
+                        <div class="carousel-indicator">Slide <span class="current-index">1</span> / <span class="total-index">3</span></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">BRANDING • GRAPHIC DESIGN</span>
+                        <h3 class="project-title">Top-Up Store Branding Kit</h3>
+                        <p class="project-desc">
+                            Paket desain promosi toko top-up game mencakup pfp deco, daftar harga (price list), dan qr code.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="project-card">
+                    <div class="carousel-container" data-carousel>
+                        <div class="carousel-slides">
+                            <img src="wallpaper1.png" alt="Wallpaper 1" class="active-slide">
+                            <img src="wallpaper2.png" alt="Wallpaper 2">
+                            <img src="wallpaper3.png" alt="Wallpaper 3">
+                            <img src="wallpaper4.png" alt="Wallpaper 4">
+                        </div>
+                        <button class="carousel-btn prev-btn" onclick="moveSlide(this, -1)">❮</button>
+                        <button class="carousel-btn next-btn" onclick="moveSlide(this, 1)">❯</button>
+                        <div class="carousel-indicator">Slide <span class="current-index">1</span> / <span class="total-index">4</span></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">CANVA • GRAPHIC DESIGN SHOWCASE</span>
+                        <h3 class="project-title">Aesthetic Visual Moodboard</h3>
+                        <p class="project-desc">
+                            Eksplorasi desain grafis & moodboard visual. Disusun secara mandiri dengan menggabungkan konsep kolase estetik, tata letak tipografi modern, serta elemen visual orisinil yang dikembangkan sendiri.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CARD 5 -->
+                <div class="project-card">
+                    <div class="carousel-container" data-carousel>
+                        <div class="carousel-slides">
+                            <img src="game1.png" alt="Game Screenshot 1" class="active-slide">
+                            <img src="game2.png" alt="Game Screenshot 2">
+                            <img src="game3.png" alt="Game Screenshot 3">
+                            <img src="game4.png" alt="Game Screenshot 4">
+                        </div>
+                        <button class="carousel-btn prev-btn" onclick="moveSlide(this, -1)">❮</button>
+                        <button class="carousel-btn next-btn" onclick="moveSlide(this, 1)">❯</button>
+                        <div class="carousel-indicator">Slide <span class="current-index">1</span> / <span class="total-index">4</span></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">GAME DEV • CONSTRUCT 2</span>
+                        <h3 class="project-title">Interactive Maze Game</h3>
+                        <p class="project-desc">
+                            Eksplorasi pembuatan game labirin 2D interaktif menggunakan engine Construct 2 dengan logika rintangan dasar.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CARD 6 -->
+                <div class="project-card">
+                    <div class="carousel-container" data-carousel>
+                        <div class="carousel-slides">
+                            <img src="wisata1.png" alt="Web Wisata 1" class="active-slide">
+                            <img src="wisata2.png" alt="Web Wisata 2">
+                            <img src="wisata3.png" alt="Web Wisata 3">
+                        </div>
+                        <button class="carousel-btn prev-btn" onclick="moveSlide(this, -1)">❮</button>
+                        <button class="carousel-btn next-btn" onclick="moveSlide(this, 1)">❯</button>
+                        <div class="carousel-indicator">Slide <span class="current-index">1</span> / <span class="total-index">3</span></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tag">WEB DEV • FRONT-END</span>
+                        <h3 class="project-title">Travel & Tourism Website</h3>
+                        <p class="project-desc">
+                            Rancangan tampilan halaman web informasi destinasi wisata menggunakan HTML5, CSS, & JS yang responsif.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. HOBBY & MUSIC SECTION -->
+        <section id="hobby" class="hobby-section reveal">
+            <div class="section-header">
+                <span class="section-tag">03 // HOBBY & INTERESTS</span>
+                <h2 class="section-title">LISTENING TO MUSIC</h2>
+            </div>
+
+            <p class="hobby-sub">
+                Mendengarkan musik favorit untuk menjaga fokus dan menumbuhkan ide-ide kreatif saat mendesain & ngoding.
+            </p>
+
+            <div class="playlist-grid">
+                <!-- CARD 1 -->
+                <div class="music-card" onmouseenter="playSong('audio1', this)" onmouseleave="pauseSong('audio1', this)">
+                    <audio id="audio1" src="song1iceonmyteeth.mp3" preload="none"></audio>
+                    <div class="vinyl-wrapper">
+                        <img src="cd1iceonmyteeth.jpg" alt="Ice On My Teeth" class="vinyl-disc">
+                        <div class="vinyl-hole"></div>
+                    </div>
+                    <div class="music-info">
+                        <h4 class="song-title">Ice On My Teeth</h4>
+                        <p><span>Artist:</span> ATEEZ</p>
+                        <p><span>Album:</span> Golden Hour Part 2</p>
+                        <p><span>Genre:</span> Hip-hop, Trap, R&B</p>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="music-card" onmouseenter="playSong('audio2', this)" onmouseleave="pauseSong('audio2', this)">
+                    <audio id="audio2" src="song2shoutout.mp3" preload="none"></audio>
+                    <div class="vinyl-wrapper">
+                        <img src="cd2shoutout.jpg" alt="Shout Out" class="vinyl-disc">
+                        <div class="vinyl-hole"></div>
+                    </div>
+                    <div class="music-info">
+                        <h4 class="song-title">Shout Out</h4>
+                        <p><span>Artist:</span> ENHYPEN</p>
+                        <p><span>Album:</span> Manifesto: Day 1</p>
+                        <p><span>Genre:</span> Pop, Rock Alternatif</p>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="music-card" onmouseenter="playSong('audio3', this)" onmouseleave="pauseSong('audio3', this)">
+                    <audio id="audio3" src="song3getlit.mp3" preload="none"></audio>
+                    <div class="vinyl-wrapper">
+                        <img src="cd3getlit.jpg" alt="GET LIT" class="vinyl-disc">
+                        <div class="vinyl-hole"></div>
+                    </div>
+                    <div class="music-info">
+                        <h4 class="song-title">GET LIT</h4>
+                        <p><span>Artist:</span> Stray Kids</p>
+                        <p><span>Album:</span> 5-STAR</p>
+                        <p><span>Genre:</span> Hip-hop Elektrik, Bounce EDM</p>
+                    </div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="music-card" onmouseenter="playSong('audio4', this)" onmouseleave="pauseSong('audio4', this)">
+                    <audio id="audio4" src="song4lotto.mp3" preload="none"></audio>
+                    <div class="vinyl-wrapper">
+                        <img src="cd4lotto.jpg" alt="Lotto" class="vinyl-disc">
+                        <div class="vinyl-hole"></div>
+                    </div>
+                    <div class="music-info">
+                        <h4 class="song-title">Lotto</h4>
+                        <p><span>Artist:</span> EXO</p>
+                        <p><span>Album:</span> EX'ACT</p>
+                        <p><span>Genre:</span> Hip-hop, Electro-pop, R&B</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LOOKISM MEDIA SHOWCASE -->
+            <div class="hobby-media-card">
+                <div class="media-card-header">
+                    <span class="media-tag">🎬 WATCHING ANIMATION & MEDIA</span>
+                    <h3 class="media-title">Lookism (Animation & Manhwa Series)</h3>
+                </div>
+
+                <div class="lookism-grid">
+                    <div class="video-column">
+                        <div class="video-wrapper">
+                            <video autoplay loop muted playsinline poster="lookism_character.jpg">
+                                <source src="phsvideo.mp4" type="video/mp4">
+                                Browser kamu tidak mendukung tag video.
+                            </video>
+                            <span class="video-badge">PHS Animation Clip</span>
+                        </div>
+                    </div>
+
+                    <div class="content-column">
+                        <div class="image-wrapper">
+                            <img src="lookismgambar.jpg" alt="Lookism Characters Showcase">
+                        </div>
+
+                        <div class="lookism-text-box">
+                            <h4>Favorite Series & Character Journey</h4>
+                            <p>
+                                Mengikuti kisah Park Hyung-seok di Lookism dari versi manhwa sampai adaptasi animasi <strong>Netflix.</strong> Perjalanan karakternya yang penuh perjuangan serta kualitas animasi dan seni visualnya selalu menarik untuk dinikmati di waktu luang.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACT SECTION -->
+        <section id="contact" class="contact-section reveal">
+            <div class="section-header">
+                <span class="section-tag">04 // GET IN TOUCH</span>
+                <h2 class="section-title">CONTACT ME</h2>
+            </div>
+
+            <p class="contact-sub">
+                Tertarik untuk berkolaborasi, diskusi seputar tugas/proyek, atau sekadar menyapa? Kirimkan pesan di bawah ini!
+            </p>
+
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <div class="info-header">
+                        <span class="status-badge">🟢 Open for Collaboration & Learning</span>
+                        <h3>Let's Connect & Talk</h3>
+                        <p>Saya selalu terbuka untuk diskusi seputar desain visual, eksplorasi web front-end, dan ide kreatif lainnya.</p>
+                    </div>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <strong>Location</strong>
+                                <p>Klaten, Jawa Tengah, Indonesia</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">✉️️</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>sofianuraini2707@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-box">
+                        <span class="social-title">FIND ME ON SOCIAL MEDIA</span>
+                        <div class="social-badges">
+                            <a href="https://wa.me/6285869450618" target="_blank" class="social-btn wa">
+                                <span>💬</span> WhatsApp
+                            </a>
+                            <a href="https://www.tiktok.com/@fiaaa.ur_" target="_blank" class="social-btn tiktok">
+                                <span>🎵</span> TikTok
+                            </a>
+                            <a href="https://www.instagram.com/_f.soffi" target="_blank" class="social-btn ig">
+                                <span>📸</span> Instagram
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="userName">Nama Lengkap <span class="required">*</span></label>
+                            <input type="text" id="userName" placeholder="Masukkan nama kamu..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userEmail">Alamat Email <span class="required">*</span></label>
+                            <input type="email" id="userEmail" placeholder="contoh: nama@gmail.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="msgSubject">Kategori Pesan <span class="required">*</span></label>
+                            <select id="msgSubject" required>
+                                <option value="" disabled selected>-- Pilih Kategori --</option>
+                                <option value="Diskusi Tugas">Discussion / Diskusi Tugas</option>
+                                <option value="Kolaborasi Project">Project Collaboration</option>
+                                <option value="Sapaan Santai">Just Saying Hi 👋</option>
+                                <option value="Lainnya">Lainnya</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userMessage">Pesan Kamu <span class="required">*</span></label>
+                            <textarea id="userMessage" rows="5" placeholder="Tuliskan pesan atau pertanyaan kamu di sini..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span>Kirim Pesan</span> 🚀
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER SEMANTIK -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 <strong>Sofia Nur Aini</strong>. All Rights Reserved.</p>
+            <p class="footer-sub">Designed with original ideas & crafted with HTML5, CSS3, JS.</p>
+        </div>
+        <button class="back-to-top" onclick="scrollToTop()" title="Kembali ke atas">
+            ▲ Top
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
